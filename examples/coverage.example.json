@@ -1,0 +1,1 @@
+{"jobs": {"widget-marketplace-search": ["widget-search-seen.md"], "gadget-directory-scan": ["gadget-scan-state.json"]}, "floors": {"sources": 5, "pages": 5, "candidates": 100, "languages_weekly": 7, "backfill_slices_per_run": 2, "adjacent_per_run": 1}}
